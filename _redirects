@@ -1,0 +1,2 @@
+# Cloudflare Pages resolves directory index pages natively, so no rewrites are needed here.
+# Add real legacy redirects below if a path ever moves.
